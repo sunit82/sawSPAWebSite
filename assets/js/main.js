@@ -9,6 +9,11 @@
 (function() {
   "use strict";
 
+  const yearsExperience = new Date().getFullYear() - 2004;
+  document.querySelectorAll('.years-experience').forEach(element => {
+    element.textContent = yearsExperience;
+  });
+
   /**
    * Apply .scrolled class to the body as the page is scrolled down
    */
